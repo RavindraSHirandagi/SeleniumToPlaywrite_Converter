@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selenium to Playwright Converter</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <header>
+        <div class="logo">
+            <span class="icon">🚀</span>
+            <h1>Sel2Play Converter</h1>
+        </div>
+        <p class="subtitle">Modernize your test automation with AI-powered conversion.</p>
+    </header>
+
+    <main class="converter-grid">
+        <!-- Input Section -->
+        <section class="card input-card">
+            <div class="card-header">
+                <h2>Selenium Input</h2>
+                <div class="actions">
+                    <input type="file" id="fileUpload" accept=".java,.py,.txt,.cs" hidden>
+                    <button class="btn-secondary" onclick="document.getElementById('fileUpload').click()">
+                        📂 Upload File
+                    </button>
+                    <span id="fileName" class="file-name"></span>
+                </div>
+            </div>
+            <textarea id="seleniumInput" placeholder="Paste your Selenium (Java/Python/C#) code here..."></textarea>
+        </section>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="convertBtn" class="btn-primary">
+                ⚡ Convert Code
+            </button>
+        </div>
+
+        <!-- Output Section -->
+        <section class="card output-card">
+            <div class="card-header">
+                <div class="header-title-group">
+                    <h2>Playwright Output</h2>
+                    <select id="languageSelect" class="lang-select">
+                        <option value="TypeScript">TypeScript</option>
+                        <option value="JavaScript">JavaScript</option>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="C#">C#</option>
+                    </select>
+                </div>
+                <div class="actions">
+                    <button id="downloadBtn" class="btn-secondary" disabled>
+                        ⬇️ Download
+                    </button>
+                    <button id="copyBtn" class="btn-secondary" disabled>
+                        📋 Copy
+                    </button>
+                </div>
+            </div>
+            <div class="output-wrapper">
+                <textarea id="playwrightOutput" placeholder="Converted code will appear here..." readonly></textarea>
+                <div id="loadingOverlay" class="hidden">
+                    <div class="spinner"></div>
+                    <p id="loadingText">Analyzing & Converting...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Powered by Local Ollama • Secure & Private</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
