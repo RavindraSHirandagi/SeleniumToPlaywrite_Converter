@@ -29,12 +29,28 @@ Built with **Python**, **Vanilla JS**, and **Local Ollama**.
 
 ## 🛠️ Prerequisites
 
+Before you begin, ensure you have the following installed:
+
 1.  **Python 3.x**: [Download Python](https://www.python.org/downloads/)
+    *   Verify installation: `python --version`
 2.  **Ollama**: [Download Ollama](https://ollama.com/)
-    *   **Recommended Model**: `codellama:latest` or `llama3:latest`
-    *   Run `ollama pull codellama` in your terminal to ensure you have the model.
+    *   Verify installation: `ollama --version`
 
 ---
+
+## 📥 Installation
+
+1.  **Clone the Repository**:
+    ```bash
+    git clone https://github.com/RavindraSHirandagi/SeleniumToPlaywrite_Converter.git
+    cd SeleniumToPlaywrite_Converter
+    ```
+
+2.  **Setup the AI Model**:
+    This project uses `codellama` for code conversion. Run the following command to download it:
+    ```bash
+    ollama pull codellama
+    ```
 
 ## 🚀 How to Run
 
